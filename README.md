@@ -168,3 +168,6 @@ flutter test
 | `No Android SDK found` | Install Android Studio, buka sekali agar SDK terpasang, lalu jalankan `flutter doctor`. |
 | HP tidak muncul di `flutter devices` | Cek kabel data, izinkan *USB debugging* di pop-up HP, atau coba mode transfer file (MTP). |
 | Notifikasi tidak muncul | Izinkan notifikasi untuk HydroMate di Pengaturan HP, dan matikan penghemat baterai untuk aplikasi ini. |
+
+YEYYY JUARAAAA 2
+
